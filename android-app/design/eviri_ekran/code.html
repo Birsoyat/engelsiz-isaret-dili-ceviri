@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>LinguScribe Translation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400;1,700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#004d64",
+                        "inverse-on-surface": "#ecf1ff",
+                        "surface-dim": "#cfdaf2",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#62fae3",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#c2cbd1",
+                        "surface-variant": "#d8e3fb",
+                        "primary-container": "#0d5c75",
+                        "surface-container-high": "#dee8ff",
+                        "surface-container": "#e7eeff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#bfc8ce",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#001f2a",
+                        "surface-container-highest": "#d8e3fb",
+                        "background": "#f9f9ff",
+                        "primary": "#004357",
+                        "on-primary-container": "#93d3ef",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#363f44",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#1e667f",
+                        "surface": "#f9f9ff",
+                        "secondary-container": "#62fae3",
+                        "on-background": "#111c2d",
+                        "secondary": "#006b5f",
+                        "on-tertiary-fixed": "#141d21",
+                        "surface-bright": "#f9f9ff",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#007165",
+                        "tertiary-fixed": "#dbe4ea",
+                        "on-surface": "#111c2d",
+                        "on-secondary-fixed-variant": "#005047",
+                        "outline": "#70787d",
+                        "inverse-primary": "#90cfec",
+                        "primary-fixed-dim": "#90cfec",
+                        "on-surface-variant": "#40484c",
+                        "primary-fixed": "#bde9ff",
+                        "tertiary-container": "#4d565b",
+                        "on-tertiary-fixed-variant": "#3f484d",
+                        "outline-variant": "#bfc8cd",
+                        "surface-container-low": "#f0f3ff",
+                        "inverse-surface": "#263143",
+                        "on-secondary-fixed": "#00201c",
+                        "secondary-fixed-dim": "#3cddc7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "container-margin": "20px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "touch-target-min": "48px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Atkinson Hyperlegible Next"],
+                        "button-text": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "headline-md": ["Atkinson Hyperlegible Next"],
+                        "body-lg": ["Atkinson Hyperlegible Next"],
+                        "headline-lg-mobile": ["Atkinson Hyperlegible Next"],
+                        "headline-lg": ["Atkinson Hyperlegible Next"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "button-text": ["16px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md relative selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation -->
+<header class="w-full top-0 sticky bg-surface dark:bg-surface-container z-50 transition-colors duration-300">
+<div class="flex items-center justify-between px-container-margin h-touch-target-min w-full max-w-7xl mx-auto">
+<button aria-label="Go back to Home" class="flex items-center justify-center w-touch-target-min h-touch-target-min rounded-full hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-95 text-on-surface-variant dark:text-on-tertiary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<div class="flex-1 flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;">hearing</span>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">LinguScribe</h1>
+</div>
+<!-- Empty div to balance header layout -->
+<div class="w-touch-target-min h-touch-target-min"></div>
+</div>
+</header>
+<!-- Main Content Area: Split Screen -->
+<main class="flex-1 flex flex-col md:flex-row h-full">
+<!-- Top Half (Camera Interface) -->
+<section class="flex-1 bg-tertiary relative flex flex-col items-center justify-center overflow-hidden border-b md:border-b-0 md:border-r border-outline-variant/30 min-h-[40vh]">
+<!-- Subtle animated background pattern or noise for 'camera active' vibe -->
+<div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0IiBoZWlnaHQ9IjQiPgo8cmVjdCB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjZmZmIiAvPgo8cmVjdCB3aWR0aD0iMSIgaGVpZ2h0PSIxIiBmaWxsPSIjMDAwIiAvPgo8L3N2Zz4=')]"></div>
+<div class="relative z-10 flex flex-col items-center p-6 bg-surface-container/10 backdrop-blur-sm rounded-xl border border-white/10 shadow-lg">
+<span class="material-symbols-outlined text-6xl text-white mb-4 animate-pulse" style="font-variation-settings: 'FILL' 1;">videocam</span>
+<p class="font-headline-md text-headline-md text-white tracking-wide">Kamera Aktif</p>
+<div class="mt-4 flex gap-2">
+<span class="h-2 w-2 rounded-full bg-error animate-ping"></span>
+<span class="text-white/70 font-label-caps text-label-caps uppercase">Live</span>
+</div>
+</div>
+<!-- Focus frame corners overlay -->
+<div class="absolute top-8 left-8 w-12 h-12 border-t-2 border-l-2 border-white/30"></div>
+<div class="absolute top-8 right-8 w-12 h-12 border-t-2 border-r-2 border-white/30"></div>
+<div class="absolute bottom-8 left-8 w-12 h-12 border-b-2 border-l-2 border-white/30"></div>
+<div class="absolute bottom-8 right-8 w-12 h-12 border-b-2 border-r-2 border-white/30"></div>
+</section>
+<!-- Bottom Half (Translation Results Area) -->
+<section class="flex-1 bg-surface-bright flex flex-col relative min-h-[50vh]">
+<div class="p-container-margin flex flex-col h-full">
+<!-- Status header -->
+<div class="flex justify-between items-center mb-stack-md">
+<h2 class="font-button-text text-button-text text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0;">translate</span>
+                         Hasil Terjemahan
+                     </h2>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-caps text-label-caps">
+                         Indonesian
+                     </span>
+</div>
+<!-- Transcription Canvas -->
+<div class="flex-1 bg-white rounded-xl border border-surface-dim shadow-sm p-6 overflow-y-auto relative flex flex-col group transition-all duration-300 hover:shadow-md hover:border-primary/20">
+<p class="font-body-lg text-body-lg text-on-surface flex-1 leading-relaxed whitespace-pre-wrap placeholder-shown:opacity-50">Silakan bicara... Teks akan muncul di sini.</p>
+<!-- Interactive Mic FAB anchored inside bottom-right -->
+
+</div>
+</div>
+<div class="flex justify-center pb-8 mt-4"><button aria-label="Start recording" class="relative w-16 h-16 rounded-full bg-primary text-on-primary shadow-lg flex items-center justify-center hover:scale-105 active:scale-95 transition-transform duration-200 focus:outline-none focus:ring-4 focus:ring-primary-container z-20"><span class="material-symbols-outlined text-3xl animate-pulse" style="font-variation-settings: 'FILL' 1;">mic</span><div class="absolute inset-0 rounded-full bg-primary opacity-20 animate-ping"></div></button></div></section>
+</main>
+<!-- Navigation Shell (Bottom Nav for Mobile) -->
+<!-- Applying Relevance Check Rule: Since this is a specialized task/transactional screen (translation in progress) with a 'Back' button, 
+         the BottomNavBar is intentionally suppressed to prioritize the Canvas as per 'Shell Visibility & Relevance' mandate. -->
+
+
+</body></html>

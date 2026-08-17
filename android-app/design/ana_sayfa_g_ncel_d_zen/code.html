@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LinguScribe - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#004d64",
+                        "inverse-on-surface": "#ecf1ff",
+                        "surface-dim": "#cfdaf2",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#62fae3",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#c2cbd1",
+                        "surface-variant": "#d8e3fb",
+                        "primary-container": "#0d5c75",
+                        "surface-container-high": "#dee8ff",
+                        "surface-container": "#e7eeff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#bfc8ce",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#001f2a",
+                        "surface-container-highest": "#d8e3fb",
+                        "background": "#f9f9ff",
+                        "primary": "#004357",
+                        "on-primary-container": "#93d3ef",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#363f44",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#1e667f",
+                        "surface": "#f9f9ff",
+                        "secondary-container": "#62fae3",
+                        "on-background": "#111c2d",
+                        "secondary": "#006b5f",
+                        "on-tertiary-fixed": "#141d21",
+                        "surface-bright": "#f9f9ff",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#007165",
+                        "tertiary-fixed": "#dbe4ea",
+                        "on-surface": "#111c2d",
+                        "on-secondary-fixed-variant": "#005047",
+                        "outline": "#70787d",
+                        "inverse-primary": "#90cfec",
+                        "primary-fixed-dim": "#90cfec",
+                        "on-surface-variant": "#40484c",
+                        "primary-fixed": "#bde9ff",
+                        "tertiary-container": "#4d565b",
+                        "on-tertiary-fixed-variant": "#3f484d",
+                        "outline-variant": "#bfc8cd",
+                        "surface-container-low": "#f0f3ff",
+                        "inverse-surface": "#263143",
+                        "on-secondary-fixed": "#00201c",
+                        "secondary-fixed-dim": "#3cddc7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "container-margin": "20px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "touch-target-min": "48px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Atkinson Hyperlegible Next"],
+                        "button-text": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "headline-md": ["Atkinson Hyperlegible Next"],
+                        "body-lg": ["Atkinson Hyperlegible Next"],
+                        "headline-lg-mobile": ["Atkinson Hyperlegible Next"],
+                        "headline-lg": ["Atkinson Hyperlegible Next"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "button-text": ["16px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: 100dvh;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col h-screen overflow-hidden">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-surface z-40 flex-shrink-0">
+<div class="flex items-center justify-between px-container-margin h-touch-target-min w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-2 text-primary hover:bg-surface-container-high transition-colors active:scale-95 duration-200 rounded-lg p-1 cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">hearing</span>
+<span class="font-headline-md text-headline-md font-bold">LinguScribe</span>
+</div>
+</div>
+</header>
+<main class="flex-grow w-full max-w-7xl mx-auto px-container-margin py-stack-md flex flex-col gap-stack-md overflow-y-auto pb-32">
+<!-- Mission Statement Bento -->
+<section class="grid grid-cols-1 gap-gutter">
+<div class="col-span-1 bg-surface-container rounded-xl p-stack-md flex flex-col justify-center relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-background mb-stack-sm relative z-10">Engelleri Birlikte Aşalım</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl relative z-10">Empowering seamless communication for everyone. Let's break barriers together with accessible, real-time translation.</p>
+</div>
+</section>
+<!-- Our Supporters (Compact Grid) -->
+<section class="py-stack-sm">
+<h2 class="font-headline-md text-headline-md font-semibold text-on-background mb-stack-sm flex items-center gap-2 text-lg">
+<span class="material-symbols-outlined text-primary text-xl">handshake</span>
+                Destekçilerimiz
+            </h2>
+<div class="grid grid-cols-3 gap-2">
+<!-- Supporter 1 -->
+<div class="flex flex-col items-center text-center gap-1 group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-2xl">corporate_fare</span>
+</div>
+<h3 class="font-label-caps text-label-caps text-on-background truncate w-full px-1">Tech Found.</h3>
+</div>
+<!-- Supporter 2 -->
+<div class="flex flex-col items-center text-center gap-1 group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-2xl">volunteer_activism</span>
+</div>
+<h3 class="font-label-caps text-label-caps text-on-background truncate w-full px-1">Global Org</h3>
+</div>
+<!-- Supporter 3 -->
+<div class="flex flex-col items-center text-center gap-1 group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-2xl">school</span>
+</div>
+<h3 class="font-label-caps text-label-caps text-on-background truncate w-full px-1">Metro Uni</h3>
+</div>
+</div>
+</section>
+</main>
+<!-- Fixed Translate Action -->
+<div class="fixed bottom-20 left-0 w-full px-container-margin pb-stack-md z-50 flex flex-col items-center bg-gradient-to-t from-background via-background to-transparent pt-8">
+<div class="relative w-full max-w-md">
+<div class="absolute inset-0 bg-secondary/20 blur-xl rounded-full animate-pulse"></div>
+<button class="relative w-full bg-secondary text-on-secondary font-headline-md text-headline-md font-bold py-4 px-8 rounded-full flex items-center justify-center gap-4 hover:bg-secondary/90 active:scale-95 transition-all shadow-lg border border-secondary-container">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">translate</span>
+                    Çevir
+                </button>
+</div>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-surface rounded-t-xl shadow-md border-t border-surface-container">
+<!-- Active Tab: Home -->
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-4 py-1.5 active:scale-90 transition-transform duration-150 w-20" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-caps text-label-caps">Home</span>
+</a>
+<!-- Inactive Tab: Translate -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-highest px-4 py-1.5 rounded-xl active:scale-90 transition-transform duration-150 w-20" href="#">
+<span class="material-symbols-outlined mb-1">interpreter_mode</span>
+<span class="font-label-caps text-label-caps">Translate</span>
+</a>
+<!-- Inactive Tab: Settings -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-highest px-4 py-1.5 rounded-xl active:scale-90 transition-transform duration-150 w-20" href="#">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-label-caps text-label-caps">Settings</span>
+</a>
+</nav>
+</body></html>

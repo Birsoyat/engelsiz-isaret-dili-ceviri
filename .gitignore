@@ -1,0 +1,35 @@
+# Gradle & Android Studio
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+android-app/build/
+android-app/app/build/
+android-app/.gradle/
+
+# Built APKs/AABs
+*.apk
+*.aab
+
+# Python / PyTorch / TensorFlow
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+.pytest_cache/
+
+# Temporary / OS
+*.zip
+Thumbs.db
+antigravity-cli-prompt.md
+continue.md
